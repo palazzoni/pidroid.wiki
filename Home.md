@@ -1,4 +1,7 @@
 Welcome to the pidroid wiki!
-As already shared the usability of linux on modern smartphone soc is great but go on mobile with a pure linux distribution can be a pain.
-First of all Android is free so the device manufacturer don't wont to waste money on GNU program adaptations on a mobile device, GNU is mature for desktop use but not for mobile use, don't understand me wrong, it will be in the future but not now....
-So from this assumption the choice to maintain on a little touch screen an environment that actually don't furnish an ecosystem is wrong   
+I am looking for expert users and hackers to improve and expand the project that would like to become an open, free and usable code base for everyone.
+As already shared the usability of linux on modern smartphone soc is great but going on mobile with a pure linux distribution can be a pain.
+First of all Android is free so the device manufacturer don't wont to waste money on drivers and Linux/GNU programs adaptations, Linux/GNU is mature enough for desktop but not for mobile: don't understand me wrong, it will be in the future but not now....
+So from this assumption the right choice will be to maintain an AOSP image and on top a Linux/Gnu environment for desktop use: we can choose the best from both world and put it on an open device that we can customize and integrate with an external sbc that can act as docking station for the desktop use.
+This is what Pidroid want to achieve,
+The project is already usable for daily operation but with the increased speed of USB 3.1 the audio/video and client/server integration from the smartphone to the Arm sbc can be much improved: VNC can have an hardware h264 encoding/decoding and also pulseaudio can achieve hardware accelleration. Thinking that TigerVNC has an open code base already working and VirtualGL, the rendering it's fast so it's only a matter of fast streaming to the display via gpu hardware encoding and decoding....  
